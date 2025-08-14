@@ -1,0 +1,44 @@
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: space-between;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .navbar .logo {
+        text-align: center;
+        flex: 1;
+    }
+
+    .navbar::before {
+        content: "Menu ↓";
+        color: white;
+        margin-right: auto;
+        font-size: 0.9rem;
+    }
+
+    .search {
+        order: 2;
+    }
+
+    .hero {
+        text-align: left;
+        padding: 2rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
